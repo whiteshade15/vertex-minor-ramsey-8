@@ -1,8 +1,8 @@
 {
   "title": "A 28-vertex graph with no 8-vertex edgeless vertex-minor: R_vm(8) ≥ 29",
   "upload_type": "dataset",
-  "creators": [{"name": "whiteshade15"}],
-  "description": "A circulant graph on 28 vertices whose local-complementation orbit contains no independent set of size 8, so the vertex-minor Ramsey number satisfies R_vm(8) ≥ 29 (previous explicit bound 23, Bae, arXiv:2604.13434). Includes two independent exact checkers, lower-bound certificates, and corrections to four values of Table 6 of Danielsen–Parker (arXiv:0804.2576). The result was found and checked by AI systems (Claude, Anthropic) at the request of whiteshade15; it has not been reviewed by a human mathematician.",
+  "creators": [{"name": "Cyrus White (whiteshade15)"}],
+  "description": "A circulant graph on 28 vertices whose local-complementation orbit contains no independent set of size 8, so the vertex-minor Ramsey number satisfies R_vm(8) ≥ 29 (previous explicit bound 23, Bae, arXiv:2604.13434). Includes two independent exact checkers, lower-bound certificates, and corrections to four values of Table 6 of Danielsen–Parker (arXiv:0804.2576). The result was found and checked by AI systems (Claude, Anthropic) at the request of Cyrus White (whiteshade15); it has not been reviewed by a human mathematician.",
   "license": "cc-by-4.0",
   "keywords": ["vertex-minor", "local complementation", "Ramsey number", "graph states", "interlace polynomial"],
   "related_identifiers": [

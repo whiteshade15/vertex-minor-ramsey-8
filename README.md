@@ -79,8 +79,8 @@ Searched on 24 December 2026: arXiv, Zenodo, GitHub (repositories, issues and pu
 
 ## Use of AI
 
-The result was found and checked by AI systems: the programs, the search and this text were produced by Claude (Anthropic) at the request of whiteshade15, and a second, separate AI session re-checked the 26-, 27- and 28-vertex graphs with its own programs. No human mathematician has reviewed the work. The claims rest on the graphs and certificates, which anyone can check with the programs here or with their own.
+The result was found and checked by AI systems: the programs, the search and this text were produced by Claude (Anthropic) at the request of Cyrus White (whiteshade15), and a second, separate AI session re-checked the 26-, 27- and 28-vertex graphs with its own programs. No human mathematician has reviewed the work. The claims rest on the graphs and certificates, which anyone can check with the programs here or with their own.
 
 ## License
 
-Code: MIT. Graphs, certificates and text: CC BY 4.0. Author name for citation: whiteshade15.
+Code: MIT. Graphs, certificates and text: CC BY 4.0. Author name for citation: Cyrus White (whiteshade15).
